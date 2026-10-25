@@ -1,0 +1,126 @@
+Act as a senior Python engineer, AML Transaction Monitoring SME, data analyst, and AI agent architect.
+
+I am building a prototype called:
+
+AML Transaction Intelligence & Optimisation Agent.
+
+Business context
+
+A bank already operates more than 30 CASA AML transaction monitoring scenarios covering customer-focused, account-focused, and entity-focused monitoring.
+
+The objective is NOT to replace the existing rule engine or existing scenarios.
+
+The objective is to help the Transaction Monitoring Design team analyse historical alerts, transaction behaviour, scenario overlap, investigation outcomes, and potential scenario optimisation opportunities.
+
+Development environment
+
+* VS Code
+* Claude coding agent
+* Local Python environment
+* pandas for initial prototype analytics
+* pytest for automated tests
+* Streamlit may be used later for a user interface
+
+Keep the implementation modular so that pandas can eventually be replaced or supplemented by PySpark and an approved enterprise data platform.
+
+Initial implementation requirements
+
+First, inspect the current project folder and explain the proposed structure.
+
+Then create the following project structure:
+
+aml-transaction-intelligence/
+app.py
+README.md
+requirements.txt
+config/
+settings.yaml
+data/
+synthetic/
+src/
+init.py
+data_validation.py
+alert_analytics.py
+transaction_analytics.py
+scenario_analysis.py
+outcome_analysis.py
+backtesting.py
+recommendation_engine.py
+tests/
+test_data_validation.py
+test_alert_analytics.py
+test_scenario_analysis.py
+test_backtesting.py
+reports/
+
+Data requirements
+
+Create synthetic datasets only for the initial prototype.
+
+Do not search for, access, copy, or modify any real banking data.
+
+Create synthetic examples for:
+
+1. Transaction history
+2. Alert history
+3. Investigation outcomes
+4. Scenario configuration and version history
+5. Customer-account relationships
+
+Use consistent synthetic identifiers and document the relationships between datasets.
+
+Include these investigation outcome categories:
+
+* Confirmed suspicious
+* Confirmed non-suspicious
+* Unresolved
+* Unknown
+
+Do not assume that every closed alert is a false positive.
+
+Analytics requirements
+
+Implement the following initial capabilities:
+
+1. Alert volume analysis by scenario and time period.
+2. Repeat-alert analysis by customer and account.
+3. Scenario overlap analysis.
+4. Investigation outcome analysis.
+5. Data-quality checks for missing IDs, duplicate records, invalid timestamps, and inconsistent joins.
+6. A basic historical backtesting framework that compares baseline results with a proposed configuration.
+7. A recommendation report containing evidence, potential benefits, risks, assumptions, and validation requirements.
+
+For backtesting, distinguish known historical true-positive alerts from confirmed non-suspicious and unresolved outcomes.
+
+Report known historical true-positive retention explicitly. Do not claim that retaining historical true positives guarantees future detection.
+
+Do not implement automatic alert suppression, automatic case closure, production threshold changes, or autonomous production deployment.
+
+Engineering standards
+
+* Use modular, readable Python.
+* Add type hints and docstrings.
+* Separate business logic from presentation.
+* Make configurable parameters explicit.
+* Add meaningful logging and error handling.
+* Write automated tests.
+* Include a small, reproducible synthetic example.
+* Make analytical calculations deterministic where possible.
+* Do not invent results or silently ignore data-quality failures.
+
+Working approach
+
+Work incrementally.
+
+First:
+
+1. Present the proposed architecture and project structure.
+2. Explain the purpose of each module.
+3. Identify assumptions and dependencies.
+4. Create the synthetic datasets.
+5. Implement the data validation module.
+6. Write and run its tests.
+
+After that, stop and report what was created, which tests passed, and what remains.
+
+Do not build the entire application in one step. Do not install additional dependencies or access external systems without asking me first.
